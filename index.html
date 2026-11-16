@@ -2501,26 +2501,26 @@ dialog.raster-dialog::backdrop {
     <a class="logo-link" href="#/" aria-label="KREVO TECHFEST, front page" id="header-logo-link"></a>
     <nav class="main-nav" aria-label="Main" id="header-nav"></nav>
     <div class="header-actions-desktop">
-      <button type="button" class="btn-text t-micro u-anim" id="motion-toggle-desktop" aria-pressed="true">(Motion: on)</button>
+      <button type="button" class="btn-text t-micro u-anim" id="motion-toggle-desktop" aria-pressed="true">Motion: on</button>
       <a class="btn-primary btn-sm t-small" href="#/faq"><span>Register →</span></a>
     </div>
     <div class="menu-btn-wrap">
-      <button type="button" class="menu-btn t-micro" id="menu-open-btn" aria-expanded="false" aria-controls="menu">(Menu)</button>
+      <button type="button" class="menu-btn t-micro" id="menu-open-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     </div>
   </div>
 </header>
 
 <div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Navigation menu" data-surface="sodium">
   <div class="menu-overlay-top grid">
-    <span class="col-1-3 t-micro">(Menu)</span>
+    <span class="col-1-3 t-micro">Menu</span>
     <div class="menu-btn-wrap">
-      <button type="button" class="menu-btn t-micro" id="menu-close-btn">(Close)</button>
+      <button type="button" class="menu-btn t-micro" id="menu-close-btn">Close</button>
     </div>
   </div>
   <div class="grid">
     <nav class="menu-overlay-links col-full" aria-label="Mobile navigation" id="menu-nav"></nav>
     <div class="menu-overlay-footer col-full">
-      <button type="button" class="btn-text t-small u-anim" id="motion-toggle-mobile" aria-pressed="true">(Motion: on)</button>
+      <button type="button" class="btn-text t-small u-anim" id="motion-toggle-mobile" aria-pressed="true">Motion: on</button>
       <a class="btn-primary t-small" href="#/faq" id="menu-tickets-btn"><span>Register →</span></a>
     </div>
   </div>
@@ -2530,7 +2530,7 @@ dialog.raster-dialog::backdrop {
 
 <footer class="site-footer" role="contentinfo" data-surface="ink" id="site-footer"></footer>
 
-<button type="button" class="top-btn t-micro u-anim" id="top-btn" data-surface="sodium">(Top)</button>
+<button type="button" class="top-btn t-micro u-anim" id="top-btn" data-surface="sodium">Top</button>
 
 <div id="tip" role="tooltip" class="t-micro"></div>
 <canvas id="trail-canvas" aria-hidden="true"></canvas>
@@ -2885,7 +2885,7 @@ const DATA = {
     { id: "s04", day: "d1", start: "13:30", end: "14:15", room: "hall-a", type: "Panel", track: "render", speakers: ["mara-velde", "yusuf-demir", "junseo-baek"], title: "Low-res, high-stakes", abstract: "Ticket machines, e-readers, car dashboards, hospital equipment: many critical screens are tiny and slow. Three engineers compare what they ship when every pixel and every millisecond is accounted for. Moderated by The Low-Res Society." },
     { id: "s05", day: "d1", start: "14:30", end: "15:10", room: "hall-a", type: "Talk", track: "interface", speakers: ["nadia-osei"], title: "Contrast is not a vibe", abstract: "Nadia shares results from 300 audits: the colour pairs that fail most often, why 4.5:1 is a floor and not a target, and how pixel-art palettes can pass WCAG 2.2 AA without losing their character. With measured examples from this website." },
     { id: "s06", day: "d1", start: "14:30", end: "16:00", room: "studio-b", type: "Workshop", track: "systems", speakers: ["kofi-adjei-brandt"], title: "Canvas at 120 frames", abstract: "A hands-on profiling session. We take a deliberately slow particle sketch and make it hit an 8.3 ms frame budget: batching draw calls, avoiding layout thrash and pausing work nobody can see. Bring a laptop with Chromium or Firefox. 120 seats." },
-    { id: "s07", day: "d2", start: "10:00", end: "10:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["priya-ramaswamy"], title: "Quantisation is a pixel problem", abstract: "Reducing a model from 32-bit to 4-bit weights is the same trade-off as reducing a photo to 16 colours. Priya shows the parallels (palettes, error diffusion, perceptual weighting) and a vision model that runs on a soil sensor with 512 KB of RAM." },
+    { id: "s07", day: "d2", start: "10:00", end: "10:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["priya-ramaswamy"], title: "Quantisation is a pixel problem", abstract: "Reducing a model from 32-bit to 4-bit weights is the same trade-off as reducing a photo to 16 colours. Priya shows the parallels in palettes, error diffusion and perceptual weighting, plus a vision model that runs on a soil sensor with 512 KB of RAM." },
     { id: "s08", day: "d2", start: "10:00", end: "11:30", room: "studio-b", type: "Workshop", track: "interface", speakers: ["tomas-ikeda-ruiz"], title: "Build a 7×9 bitmap font", abstract: "Design a digit set and four letters on a 7×9 grid, store them as data and render them in the browser with nothing but rectangles. The same technique draws the giant numerals on this site's front page. 120 seats." },
     { id: "s09", day: "d2", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "render", speakers: ["junseo-baek"], title: "Sixteen greys", abstract: "E-paper has 16 levels of grey, refreshes in hundreds of milliseconds and holds an image with zero power. Jun-seo explains waveform design, ghosting, and why interfaces for e-ink should animate less and plan more." },
     { id: "s10", day: "d2", start: "13:30", end: "14:10", room: "hall-a", type: "Talk", track: "interface", speakers: ["ines-calderon"], title: "A design system in eight colours", abstract: "Inês's team cut a municipal palette from 112 colours to 8. This is the story of the audit, the contrast maths, the angry emails and the measured result: 31% fewer support tickets about unreadable forms in the first year." },
@@ -2896,7 +2896,7 @@ const DATA = {
     { id: "s15", day: "d3", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["kofi-adjei-brandt"], title: "Frame budget: 8.3 ms", abstract: "At 120 Hz the browser gives you 8.3 milliseconds per frame, minus its own work. Kofi breaks down where that time goes on a mid-range phone and shows six fixes, each measured before and after." },
     { id: "s16", day: "d3", start: "13:30", end: "14:15", room: "hall-a", type: "Panel", track: "craft", speakers: ["sanna-lindqvist", "leo-marchetti", "ines-calderon"], title: "Who keeps the pixels?", abstract: "An archivist, an artist and a public-sector designer on ownership, licences and maintenance: who is responsible for digital work after launch day, and what does it cost to look after it for 20 years?" },
     { id: "s17", day: "d3", start: "13:30", end: "15:00", room: "studio-b", type: "Workshop", track: "systems", speakers: ["priya-ramaswamy"], title: "Shrink a model until it breaks", abstract: "Take a small image classifier, quantise it step by step from 32 bits to 2, and chart accuracy against size until you find the cliff together. Python notebooks provided; no GPU required. 120 seats." },
-    { id: "s18", day: "d3", start: "15:30", end: "16:30", room: "hall-a", type: "Keynote", track: "systems", speakers: ["yusuf-demir"], title: "What the codec threw away", abstract: "Every compressed image is a list of decisions about what you will not notice. Yusuf closes KREVO TECHFEST by putting the discarded detail back on screen (chroma, high frequencies, banding) and asking what our tools should keep." }
+    { id: "s18", day: "d3", start: "15:30", end: "16:30", room: "hall-a", type: "Keynote", track: "systems", speakers: ["yusuf-demir"], title: "What the codec threw away", abstract: "Every compressed image is a list of decisions about what you will not notice. Yusuf closes KREVO TECHFEST by putting the discarded detail back on screen, including chroma, high frequencies and banding, and asking what our tools should keep." }
   ],
   breaks: [
     { day: "d1", start: "09:00", end: "10:00", room: "foyer", title: "Doors and badge pickup" },
@@ -2904,7 +2904,7 @@ const DATA = {
     { day: "d1", start: "18:00", end: "21:00", room: "rooftop", title: "Night Grid: drinks on the roof" },
     { day: "d2", start: "09:30", end: "10:00", room: "foyer", title: "Doors and coffee" },
     { day: "d2", start: "12:30", end: "13:30", room: "foyer", title: "Lunch" },
-    { day: "d2", start: "17:00", end: "19:00", room: "foyer", title: "Badge swap (bring the badge you made on this site)" },
+    { day: "d2", start: "17:00", end: "19:00", room: "foyer", title: "Badge swap — bring the badge you made on this site" },
     { day: "d3", start: "09:30", end: "10:00", room: "foyer", title: "Doors and coffee" },
     { day: "d3", start: "12:30", end: "13:30", room: "foyer", title: "Lunch" },
     { day: "d3", start: "16:30", end: "17:30", room: "foyer", title: "Closing drinks" }
@@ -2960,9 +2960,9 @@ const DATA = {
     heroDate: "15–17.09.2027",
     heroTimes: ["10.00 CEST", "16.30 CEST"],
     heroCycle: [
-      { desktop: "15/17", mobile: ["15/", "17"], caption: "(Dates)" },
-      { desktop: "09/27", mobile: ["09/", "27"], caption: "(Month, year)" },
-      { desktop: "3DAYS", mobile: ["3", "DAYS"], caption: "(Duration)" }
+      { desktop: "15/17", mobile: ["15/", "17"], caption: "Dates" },
+      { desktop: "09/27", mobile: ["09/", "27"], caption: "Month, year" },
+      { desktop: "3DAYS", mobile: ["3", "DAYS"], caption: "Duration" }
     ],
     heroSplit: [
       { left: "", right: "Starting on a Wednesday at the end of the summer," },
@@ -2978,7 +2978,7 @@ const DATA = {
     tracksLead: "Four tracks. Pick one, or wander between rooms.",
     daysLead: "Resolution on Wednesday, palette on Thursday, motion on Friday.",
     speakersLead: "Ten speakers. Each gets a room full of people who care about the same tiny details.",
-    posterLeftHead: ["(Benefits)", "Krevo Techfest", "Six reasons to", "build, pitch &", "showcase"],
+    posterLeftHead: ["Benefits", "Krevo Techfest", "Six reasons to", "build, pitch &", "showcase"],
     posterRightHead: [
       "Benefits of participation.",
       "Opportunities across careers, startup funding, ₹50,000+ cash prizes, recognition and market showcase."
@@ -3001,7 +3001,7 @@ const DATA = {
     ],
     badgeTitle: "Make a badge",
     badgeLead: "Choose a 16 × 16 pixelated avatar, add your name, and bring it to the badge swap on Thursday at 17.00.",
-    colophon: "Set in Inter Tight (Google Fonts) and the RASTER 7×9 bitmap, drawn as rectangles in code. Portraits: AI-generated images reduced to 32 × 32 grids of four colours. Organised, in fiction, by The Low-Res Society.",
+    colophon: "Set in Inter Tight from Google Fonts and the RASTER 7×9 bitmap, drawn as rectangles in code. Portraits: AI-generated images reduced to 32 × 32 grids of four colours. Organised, in fiction, by The Low-Res Society.",
     honesty: "KREVO TECHFEST is a fictional conference made as a design study. The organiser, venue, speakers and talks are invented; any resemblance to real people is coincidental. Nothing on this site can be bought.",
     version: "© 2026 design study · v1.0",
     countdownOver: "The conference has started. Or, given that it is fictional, it has not."
@@ -3597,7 +3597,7 @@ const APP = (() => {
     state.motionOn = Boolean(on);
     storageSet("raster27.motion", state.motionOn);
     document.documentElement.classList.toggle("motion-on", state.motionOn);
-    const label = state.motionOn ? "(Motion: on)" : "(Motion: off)";
+    const label = state.motionOn ? "Motion: on" : "Motion: off";
     const dBtn = document.getElementById("motion-toggle-desktop");
     const mBtn = document.getElementById("motion-toggle-mobile");
     [dBtn, mBtn].forEach(btn => {
@@ -3941,7 +3941,7 @@ const APP = (() => {
 
     const headerNav = document.getElementById("header-nav");
     headerNav.innerHTML = DATA.nav.map(n =>
-      `<a class="nav-link t-micro u-anim" href="${esc(n.href)}"${n.landingTarget ? ` data-landing-target="${esc(n.landingTarget)}"` : ""}>(${esc(n.label)})</a>`
+      `<a class="nav-link t-micro u-anim" href="${esc(n.href)}"${n.landingTarget ? ` data-landing-target="${esc(n.landingTarget)}"` : ""}>${esc(n.label)}</a>`
     ).join("");
 
     const menuNav = document.getElementById("menu-nav");
@@ -4001,21 +4001,21 @@ const APP = (() => {
       </div>
       <div class="grid footer-cols">
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(Where)</p>
+          <p class="t-micro footer-block-head">Where</p>
           <p class="t-small">${esc(DATA.meta.venue.name)}<br>${esc(DATA.meta.venue.street)}<br>${esc(DATA.meta.venue.city)}<br>${esc(DATA.meta.venue.country)}</p>
         </div>
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(When)</p>
+          <p class="t-micro footer-block-head">When</p>
           <p class="t-small">Wednesday 15 – Friday 17 September 2027<br>Talks 10.00–16.30 CEST</p>
         </div>
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(Pages)</p>
+          <p class="t-micro footer-block-head">Pages</p>
           <ul class="footer-nav-list">
-            ${DATA.nav.map(n => `<li><a class="btn-text t-small u-anim" href="${esc(n.href)}">(${esc(n.label)})</a></li>`).join("")}
+            ${DATA.nav.map(n => `<li><a class="btn-text t-small u-anim" href="${esc(n.href)}">${esc(n.label)}</a></li>`).join("")}
           </ul>
         </div>
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(Colophon)</p>
+          <p class="t-micro footer-block-head">Colophon</p>
           <p class="t-small">${esc(DATA.copy.colophon)}</p>
         </div>
       </div>
@@ -4517,7 +4517,7 @@ const APP = (() => {
         <div class="capacity-svg-wrap" tabindex="0" role="img" aria-label="Capacity grid: ${soldTotal} of ${total} passes sold, ${openTotal} open. Use arrow keys to inspect cells.">
           <svg class="capacity-svg" viewBox="0 0 ${vbW} ${vbH}" shape-rendering="crispEdges" aria-hidden="true">${rects}<rect id="cap-focus-ring" x="0" y="0" width="${cell}" height="${cell}" fill="none" stroke="${DATA.tokens.ink}" stroke-width="2" visibility="hidden"/></svg>
         </div>
-        <figcaption class="t-micro" style="margin-top:8px;">(Fig. 1 — Capacity: ${total} cells, one per pass.)</figcaption>
+        <figcaption class="t-micro" style="margin-top:8px;">Fig. 1 — Capacity: ${total} cells, one per pass.</figcaption>
         <ul class="capacity-legend t-micro">
           <li class="legend-item"><span class="legend-swatch" style="background:${three.color}"></span>Three-day pass, ${three.sold} sold</li>
           <li class="legend-item"><span class="legend-swatch" style="background:${day.color}"></span>Day pass, ${day.sold} sold</li>
@@ -4693,8 +4693,8 @@ const APP = (() => {
           <a class="btn-primary video-hero-register-btn" href="#/tickets"><span>Register now</span></a>
         </div>
         <div class="video-hero-bar">
-          <span class="t-micro">(00)</span>
-          <button type="button" class="btn-text t-micro u-anim" data-scrollto="hero">(Scroll ↓)</button>
+          <span class="t-micro">00</span>
+          <button type="button" class="btn-text t-micro u-anim" data-scrollto="hero">Scroll ↓</button>
         </div>
       </section>
 
@@ -4717,7 +4717,7 @@ const APP = (() => {
 
       <section class="sec" id="about" data-surface="sodium" data-pager="About">
         <div class="grid">
-          <p class="col-1-3 t-micro">(About)</p>
+          <p class="col-1-3 t-micro">About</p>
           <h2 class="col-5-12 t-h2 reveal-text">${esc(c.aboutLead)}</h2>
         </div>
       </section>
@@ -4725,7 +4725,7 @@ const APP = (() => {
       <section class="sec" id="numbers" data-surface="ink" data-pager="Numbers">
         <h2 class="visually-hidden">Conference numbers and countdown</h2>
         <div class="grid">
-          <p class="col-1-3 t-micro">(In numbers)</p>
+          <p class="col-1-3 t-micro">In numbers</p>
         </div>
         <div class="grid stats-grid-row">
           <div class="stats-items" id="stats-items"></div>
@@ -4733,7 +4733,7 @@ const APP = (() => {
         </div>
         <div class="grid countdown-block">
           <div class="col-full">
-            <p class="t-micro">(Doors open in)</p>
+            <p class="t-micro">Doors open in</p>
             <div id="countdown-wrap"></div>
             <p class="visually-hidden" id="countdown-sr" aria-live="off"></p>
           </div>
@@ -4742,7 +4742,7 @@ const APP = (() => {
 
       <section class="sec" id="tracks" data-surface="ink" data-pager="Tracks">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Tracks)</p>
+          <p class="col-1-3 t-micro">Tracks</p>
           <h2 class="col-5-12 t-h2 t-paper reveal-text">${esc(c.tracksLead)}</h2>
         </div>
         <div class="grid tracks-grid" id="tracks-grid"></div>
@@ -4750,11 +4750,11 @@ const APP = (() => {
 
       <section class="sec" id="speakers-preview" data-surface="sodium" data-pager="Speakers">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Speakers)</p>
+          <p class="col-1-3 t-micro">Speakers</p>
           <h2 class="col-5-12 t-h2 reveal-text">${esc(c.speakersLead)}</h2>
           <div class="col-full speakers-preview-grid" id="speakers-preview-grid"></div>
           <div class="col-full speakers-footer-link">
-            <a class="btn-text t-micro u-anim" href="#/speakers">(All speakers and their talks)</a>
+            <a class="btn-text t-micro u-anim" href="#/speakers">All speakers and their talks</a>
           </div>
         </div>
       </section>
@@ -4777,7 +4777,7 @@ const APP = (() => {
 
       <section class="sec" id="passes" data-surface="sodium" data-pager="Sponsor Us">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Sponsor Us)</p>
+          <p class="col-1-3 t-micro">Sponsor Us</p>
           <div class="col-5-12">
             <h2 class="t-h2 reveal-text">Sponsor Us. Put your brand where the next big ideas begin.</h2>
             <p class="t-body sponsor-lead reveal-text">Connect your brand with emerging innovators, discover exceptional student talent, showcase your products and become part of a growing technology and innovation ecosystem.</p>
@@ -4792,7 +4792,7 @@ const APP = (() => {
 
       <section class="sec" id="faq" data-surface="paper" data-pager="FAQ">
         <div class="grid">
-          <p class="col-1-3 t-micro">(FAQ)</p>
+          <p class="col-1-3 t-micro">FAQ</p>
           <div class="col-5-12">
             <h2 class="t-h2">Questions</h2>
             <div class="faq-list">
@@ -5826,7 +5826,7 @@ const APP = (() => {
             <figcaption class="speaker-card-figcap">
               <h3 class="t-lead speaker-card-name">${esc(sp.name)}</h3>
               <p class="t-micro speaker-card-role">${esc(sp.role)}</p>
-              <p class="t-micro speaker-card-talk">(${esc(firstSess ? firstSess.title : "")})</p>
+              <p class="t-micro speaker-card-talk">${esc(firstSess ? firstSess.title : "")}</p>
             </figcaption>
           </a>
         </figure>
@@ -6148,7 +6148,7 @@ const APP = (() => {
     main.innerHTML = `
       <section class="sub-sec" data-surface="paper" data-pager="Schedule">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Schedule)</p>
+          <p class="col-1-3 t-micro">Schedule</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.scheduleTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.scheduleLead)}</p>
@@ -6171,12 +6171,12 @@ const APP = (() => {
                   </button>`;
                 }).join("")}
               </div>
-              <button type="button" class="chip-toggle t-small" id="sched-agenda-btn" aria-pressed="${state.filters.agendaOnly ? "true" : "false"}">(My agenda only)</button>
+              <button type="button" class="chip-toggle t-small" id="sched-agenda-btn" aria-pressed="${state.filters.agendaOnly ? "true" : "false"}">My agenda only</button>
               <div class="seg-group" role="group" aria-label="Schedule view">
-                <button type="button" class="chip-toggle t-small" id="view-timeline-btn" aria-pressed="${state.filters.view === "timeline" ? "true" : "false"}">(Timeline)</button>
-                <button type="button" class="chip-toggle t-small" id="view-table-btn" aria-pressed="${state.filters.view === "table" ? "true" : "false"}">(Table)</button>
+                <button type="button" class="chip-toggle t-small" id="view-timeline-btn" aria-pressed="${state.filters.view === "timeline" ? "true" : "false"}">Timeline</button>
+                <button type="button" class="chip-toggle t-small" id="view-table-btn" aria-pressed="${state.filters.view === "table" ? "true" : "false"}">Table</button>
               </div>
-              <button type="button" class="btn-text t-micro u-anim" id="sched-ics-btn">(Download .ics)</button>
+              <button type="button" class="btn-text t-micro u-anim" id="sched-ics-btn">Download .ics</button>
             </div>
           </div>
         </div>
@@ -6242,7 +6242,7 @@ const APP = (() => {
           <div class="schedule-empty">
             ${emptyIcon}
             <p class="t-lead">${esc(msg)}</p>
-            <button type="button" class="btn-text t-small u-anim" id="sched-clear-btn">(Clear filters)</button>
+            <button type="button" class="btn-text t-small u-anim" id="sched-clear-btn">Clear filters</button>
           </div>
         `;
         document.getElementById("sched-clear-btn").addEventListener("click", () => {
@@ -6523,7 +6523,7 @@ const APP = (() => {
     main.innerHTML = `
       <section class="sub-sec" data-surface="sodium" data-pager="Team">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Team)</p>
+          <p class="col-1-3 t-micro">Team</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.speakersTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.speakersLeadPage)}</p>
@@ -6538,8 +6538,8 @@ const APP = (() => {
                 }).join("")}
               </div>
               <div class="seg-group" role="group" aria-label="Sort speakers">
-                <button type="button" class="chip-toggle t-small" id="spk-sort-az" aria-pressed="${state.speakersFilter.sort === "az" ? "true" : "false"}">(A–Z)</button>
-                <button type="button" class="chip-toggle t-small" id="spk-sort-day" aria-pressed="${state.speakersFilter.sort === "day" ? "true" : "false"}">(By day)</button>
+                <button type="button" class="chip-toggle t-small" id="spk-sort-az" aria-pressed="${state.speakersFilter.sort === "az" ? "true" : "false"}">A–Z</button>
+                <button type="button" class="chip-toggle t-small" id="spk-sort-day" aria-pressed="${state.speakersFilter.sort === "day" ? "true" : "false"}">By day</button>
               </div>
             </div>
           </div>
@@ -6674,11 +6674,11 @@ const APP = (() => {
                 </div>
                 <input class="scrubber-input" type="range" id="res-scrubber" min="0" max="3" step="1" value="3" aria-valuetext="32 × 32">
               </div>
-              <figcaption class="t-micro" style="margin-top:8px;">(Portrait: generated image reduced to a 32 × 32 grid of 4 colours.)</figcaption>
+              <figcaption class="t-micro" style="margin-top:8px;">Portrait: generated image reduced to a 32 × 32 grid of 4 colours.</figcaption>
             </figure>
           </div>
           <div class="col-7-12">
-            <p class="t-micro">(Speaker ${String(idx + 1).padStart(2, "0")}/${String(DATA.speakers.length).padStart(2, "0")})</p>
+            <p class="t-micro">Speaker ${String(idx + 1).padStart(2, "0")}/${String(DATA.speakers.length).padStart(2, "0")}</p>
             <h1 class="t-h1" tabindex="-1" style="margin-top:8px;">${esc(sp.name)}</h1>
             <p class="t-lead" style="margin-top:16px;">${esc(sp.role)}</p>
             <p class="t-small" style="margin-top:8px;">${esc(sp.org)}, ${esc(sp.city)} · <span class="track-chip track-chip-${esc(sp.track)}">${esc(tr.label)}</span></p>
@@ -6696,7 +6696,7 @@ const APP = (() => {
                       <p class="t-micro tnum">${esc(d.label)} · ${fmtTime(s.start)}–${fmtTime(s.end)} · ${esc(r.name)} · ${esc(s.type)}</p>
                       <h3 class="t-small fw-600" style="margin-top:4px;">${esc(s.title)}</h3>
                     </div>
-                    <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "(In agenda)" : "(Add to agenda)"}</button>
+                    <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "In agenda" : "Add to agenda"}</button>
                   </div>
                   <p class="t-body">${esc(s.abstract)}</p>
                 </div>`;
@@ -6704,8 +6704,8 @@ const APP = (() => {
             </div>
 
             <div class="speaker-prev-next">
-              <a class="btn-text t-small u-anim" href="#/speakers/${esc(prevSp.id)}">(Previous: ${esc(prevSp.name)})</a>
-              <a class="btn-text t-small u-anim" href="#/speakers/${esc(nextSp.id)}">(Next: ${esc(nextSp.name)})</a>
+              <a class="btn-text t-small u-anim" href="#/speakers/${esc(prevSp.id)}">Previous: ${esc(prevSp.name)}</a>
+              <a class="btn-text t-small u-anim" href="#/speakers/${esc(nextSp.id)}">Next: ${esc(nextSp.name)}</a>
             </div>
           </div>
         </div>
@@ -6729,7 +6729,7 @@ const APP = (() => {
       toggleAgenda(btn.dataset.ag);
       const added = state.agenda.includes(btn.dataset.ag);
       btn.setAttribute("aria-pressed", added ? "true" : "false");
-      btn.textContent = added ? "(In agenda)" : "(Add to agenda)";
+      btn.textContent = added ? "In agenda" : "Add to agenda";
     });
   }
 
@@ -6743,7 +6743,7 @@ const APP = (() => {
     main.innerHTML = `
       <section class="sub-sec" data-surface="paper" data-pager="Talks">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Talks)</p>
+          <p class="col-1-3 t-micro">Talks</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.talksTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.talksLead)}</p>
@@ -6757,7 +6757,7 @@ const APP = (() => {
               <div class="track-toggles-wrap" id="talks-type-toggles">
                 ${["Talk", "Keynote", "Workshop", "Panel"].map(tp => {
                   const pressed = state.talksFilter.types.includes(tp);
-                  return `<button type="button" class="chip-toggle t-small" data-type="${tp}" aria-pressed="${pressed ? "true" : "false"}">(${tp})</button>`;
+                  return `<button type="button" class="chip-toggle t-small" data-type="${tp}" aria-pressed="${pressed ? "true" : "false"}">${tp}</button>`;
                 }).join("")}
               </div>
               <div class="track-toggles-wrap" id="talks-track-toggles">
@@ -6765,7 +6765,7 @@ const APP = (() => {
                   const pressed = state.talksFilter.tracks.includes(t.id);
                   return `<button type="button" class="chip-toggle t-small" data-track="${esc(t.id)}" aria-pressed="${pressed ? "true" : "false"}">
                     <svg width="10" height="10" viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="10" height="10" fill="${DATA.tokens.ink}"/><rect x="1" y="1" width="8" height="8" fill="${t.chipBg}"/></svg>
-                    (${esc(t.label)})
+                    ${esc(t.label)}
                   </button>`;
                 }).join("")}
               </div>
@@ -6845,7 +6845,7 @@ const APP = (() => {
         wrapEl.innerHTML = `
           <div class="schedule-empty">
             <p class="t-lead">No session matches “${esc(state.talksFilter.query)}”.</p>
-            <button type="button" class="btn-text t-small u-anim" id="talks-clear-btn">(Clear search)</button>
+            <button type="button" class="btn-text t-small u-anim" id="talks-clear-btn">Clear search</button>
           </div>
         `;
         document.getElementById("talks-clear-btn").addEventListener("click", () => {
@@ -6912,7 +6912,7 @@ const APP = (() => {
                       <p class="t-body">${highlightText(s.abstract, state.talksFilter.query)}</p>
                       <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
                         <span class="t-micro">Speakers: ${spks}</span>
-                        <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "(In agenda)" : "(Add to agenda)"}</button>
+                        <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "In agenda" : "Add to agenda"}</button>
                       </div>
                     </td>
                   </tr>
@@ -7000,7 +7000,7 @@ const APP = (() => {
     main.innerHTML = `
       <section class="sub-sec" data-surface="paper" data-pager="Venue">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Venue)</p>
+          <p class="col-1-3 t-micro">Venue</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.venueTitle)}</h1>
             <p class="t-lead" style="margin-top:16px;">${esc(DATA.copy.venueLead)}</p>
@@ -7010,7 +7010,7 @@ const APP = (() => {
         <div class="grid venue-grid">
           <figure class="col-1-8">
             <svg class="venue-svg" id="venue-plan-svg" viewBox="0 0 40 24" shape-rendering="crispEdges" role="img" aria-label="Floor plan of DDU" aria-describedby="venue-plan-alt"></svg>
-            <figcaption class="t-micro" style="margin-top:8px;">(Fig. 2 — DDU schematic plan. Select a room to inspect access and seats.)</figcaption>
+            <figcaption class="t-micro" style="margin-top:8px;">Fig. 2 — DDU schematic plan. Select a room to inspect access and seats.</figcaption>
             <ul class="visually-hidden" id="venue-plan-alt">
               ${DATA.rooms.map(r => `<li>${esc(r.name)}: level ${r.level}, ${esc(r.seats)} seats. ${esc(r.features.join(", "))}.</li>`).join("")}
             </ul>
@@ -7127,7 +7127,7 @@ const APP = (() => {
     main.innerHTML = `
       <section class="sub-sec" data-surface="paper" data-pager="FAQ" id="faq">
         <div class="grid">
-          <p class="col-1-3 t-micro">(FAQ)</p>
+          <p class="col-1-3 t-micro">FAQ</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">Questions</h1>
             <div class="faq-list">
@@ -7167,7 +7167,7 @@ const APP = (() => {
     main.innerHTML = `
       <section class="sub-sec" data-surface="ink" data-pager="Badge maker">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Badge maker)</p>
+          <p class="col-1-3 t-micro">Badge maker</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.badgeTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.badgeLead)}</p>
@@ -7179,7 +7179,7 @@ const APP = (() => {
             <p class="t-micro badge-status" id="badge-status" aria-live="polite"></p>
             <div class="avatar-group" role="radiogroup" aria-label="Pixelated avatar options" id="badge-avatars">
               ${BADGE_AVATARS.map(av => `
-                <button type="button" class="avatar-swatch" role="radio" aria-checked="${av.id === state.badge.avatarId ? "true" : "false"}" aria-label="${esc(av.name)} (${esc(av.group)})" title="${esc(av.name)} (${esc(av.group)})" data-avatar="${esc(av.id)}">
+                <button type="button" class="avatar-swatch" role="radio" aria-checked="${av.id === state.badge.avatarId ? "true" : "false"}" aria-label="${esc(av.name)} - ${esc(av.group)}" title="${esc(av.name)} - ${esc(av.group)}" data-avatar="${esc(av.id)}">
                   ${renderAvatarThumbSvg(av)}
                 </button>
               `).join("")}
@@ -7188,14 +7188,14 @@ const APP = (() => {
           <div class="col-8-12">
             <figure>
               <svg class="badge-preview-svg" id="badge-preview" viewBox="0 0 320 480" shape-rendering="crispEdges" role="img" aria-label="Badge for ${esc(state.badge.name)}"></svg>
-              <figcaption class="t-micro" style="margin-top:8px;">(Preview: 320 × 480 printable SVG badge.)</figcaption>
+              <figcaption class="t-micro" style="margin-top:8px;">Preview: 320 × 480 printable SVG badge.</figcaption>
             </figure>
             <div class="field-group badge-name-field">
               <label class="t-micro" for="badge-name-input">Name on badge</label>
               <input class="text-input" type="text" id="badge-name-input" maxlength="18" value="${esc(state.badge.name)}">
             </div>
             <div class="badge-dl-wrap">
-              <button type="button" class="btn-primary t-small" id="badge-dl-btn"><span>(Download SVG)</span></button>
+              <button type="button" class="btn-primary t-small" id="badge-dl-btn"><span>Download SVG</span></button>
             </div>
           </div>
         </div>
@@ -7237,8 +7237,8 @@ const APP = (() => {
 
     function updateStatus() {
       const idx = BADGE_AVATARS.findIndex(a => a.id === currentAvatar.id);
-      canvas.setAttribute("aria-label", `${currentAvatar.name} (${currentAvatar.group}), 16 by 16 pixelated avatar.`);
-      statusEl.textContent = `${currentAvatar.name} · ${currentAvatar.group} (${idx + 1} of ${BADGE_AVATARS.length})`;
+      canvas.setAttribute("aria-label", `${currentAvatar.name} - ${currentAvatar.group}, 16 by 16 pixelated avatar.`);
+      statusEl.textContent = `${currentAvatar.name} · ${currentAvatar.group} - ${idx + 1} of ${BADGE_AVATARS.length}`;
     }
 
     function drawPreview() {
@@ -7357,7 +7357,7 @@ const APP = (() => {
             ${svgBitmapText("404", ch, DATA.tokens.ink, { className: "notfound-bitmap", ariaHidden: true, bold: true })}
             <h1 class="t-h1" tabindex="-1">Nothing at this address.</h1>
             <div style="margin-top:32px;">
-              <a class="btn-text t-lead u-anim" href="#/">(Back to the front page)</a>
+              <a class="btn-text t-lead u-anim" href="#/">Back to the front page</a>
             </div>
           </div>
         </div>
