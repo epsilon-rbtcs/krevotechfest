@@ -2502,7 +2502,7 @@ dialog.raster-dialog::backdrop {
     <nav class="main-nav" aria-label="Main" id="header-nav"></nav>
     <div class="header-actions-desktop">
       <button type="button" class="btn-text t-micro u-anim" id="motion-toggle-desktop" aria-pressed="true">Motion: on</button>
-      <a class="btn-primary btn-sm t-small" href="#/faq"><span>Register →</span></a>
+      <a class="btn-primary btn-sm t-small" href="https://unstop.com/"><span>Register →</span></a>
     </div>
     <div class="menu-btn-wrap">
       <button type="button" class="menu-btn t-micro" id="menu-open-btn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -2521,7 +2521,7 @@ dialog.raster-dialog::backdrop {
     <nav class="menu-overlay-links col-full" aria-label="Mobile navigation" id="menu-nav"></nav>
     <div class="menu-overlay-footer col-full">
       <button type="button" class="btn-text t-small u-anim" id="motion-toggle-mobile" aria-pressed="true">Motion: on</button>
-      <a class="btn-primary t-small" href="#/faq" id="menu-tickets-btn"><span>Register →</span></a>
+      <a class="btn-primary t-small" href="https://unstop.com/" id="menu-tickets-btn"><span>Register →</span></a>
     </div>
   </div>
 </div>
@@ -3001,8 +3001,6 @@ const DATA = {
     ],
     badgeTitle: "Make a badge",
     badgeLead: "Choose a 16 × 16 pixelated avatar, add your name, and bring it to the badge swap on Thursday at 17.00.",
-    colophon: "Set in Inter Tight from Google Fonts and the RASTER 7×9 bitmap, drawn as rectangles in code. Portraits: AI-generated images reduced to 32 × 32 grids of four colours. Organised, in fiction, by The Low-Res Society.",
-    honesty: "KREVO TECHFEST is a fictional conference made as a design study. The organiser, venue, speakers and talks are invented; any resemblance to real people is coincidental. Nothing on this site can be bought.",
     version: "© 2026 design study · v1.0",
     countdownOver: "The conference has started. Or, given that it is fictional, it has not."
   }
@@ -4006,7 +4004,7 @@ const APP = (() => {
         </div>
         <div class="footer-block">
           <p class="t-micro footer-block-head">When</p>
-          <p class="t-small">Wednesday 15 – Friday 17 September 2027<br>Talks 10.00–16.30 CEST</p>
+          <p class="t-small">To Be Declared after AKTU Exams</p>
         </div>
         <div class="footer-block">
           <p class="t-micro footer-block-head">Pages</p>
@@ -4014,13 +4012,8 @@ const APP = (() => {
             ${DATA.nav.map(n => `<li><a class="btn-text t-small u-anim" href="${esc(n.href)}">${esc(n.label)}</a></li>`).join("")}
           </ul>
         </div>
-        <div class="footer-block">
-          <p class="t-micro footer-block-head">Colophon</p>
-          <p class="t-small">${esc(DATA.copy.colophon)}</p>
-        </div>
       </div>
       <div class="grid footer-bottom">
-        <p class="footer-honesty t-small">${esc(DATA.copy.honesty)}</p>
         <p class="footer-ver t-micro">${esc(DATA.copy.version)}</p>
       </div>
       <svg class="footer-staircase" viewBox="0 0 ${stairCells} 1" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">${stairRects}</svg>
@@ -4690,7 +4683,7 @@ const APP = (() => {
           <canvas class="video-hero-canvas" id="video-hero-canvas" role="img" aria-label="BIGGEST TECHFEST OF GORAKHPUR"></canvas>
         </div>
         <div class="video-hero-cta">
-          <a class="btn-primary video-hero-register-btn" href="#/tickets"><span>Register now</span></a>
+          <a class="btn-primary video-hero-register-btn" href="https://unstop.com/"><span>Register now</span></a>
         </div>
         <div class="video-hero-bar">
           <span class="t-micro">00</span>
