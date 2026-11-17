@@ -1007,7 +1007,7 @@ html:not(.motion-on) .btn-primary:not([aria-disabled="true"]):hover::before {
 .hero-sec {
   padding-inline: var(--margin);
   padding-top: var(--s4);
-  padding-bottom: var(--s6);
+  padding-bottom: var(--s3);
 }
 
 @media (min-width: 1024px) {
@@ -1058,6 +1058,27 @@ html:not(.motion-on) .btn-primary:not([aria-disabled="true"]):hover::before {
   margin-top: var(--s6);
 }
 
+.hero-campus-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1744 / 584;
+  overflow: hidden;
+  margin-bottom: clamp(48px, 5.5vw, 80px);
+  border: 1px solid var(--ink);
+}
+
+.hero-campus-img {
+  position: absolute;
+  display: block;
+  max-width: none;
+  width: 110.0917%;
+  height: auto;
+  left: -5.0459%;
+  top: -39.0411%;
+  pointer-events: none;
+  user-select: none;
+}
+
 .hero-canvas {
   display: block;
   width: 100%;
@@ -1072,7 +1093,11 @@ html:not(.motion-on) .btn-primary:not([aria-disabled="true"]):hover::before {
 }
 
 .hero-sub-row {
-  margin-top: var(--s3);
+  margin-top: 12px;
+}
+
+#about {
+  padding-top: clamp(8px, 2vw, 36px);
 }
 
 .hero-caption {
@@ -2158,77 +2183,6 @@ mark {
   gap: var(--s3);
 }
 
-/* Venue */
-.venue-grid {
-  margin-top: var(--s6);
-  row-gap: var(--s5);
-}
-
-.venue-svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.venue-room-shape {
-  cursor: pointer;
-}
-
-.venue-room-list {
-  display: flex;
-  flex-direction: column;
-  border-top: var(--rule);
-}
-
-.venue-room-btn {
-  width: 100%;
-  text-align: left;
-  padding: 12px 8px;
-  border-bottom: var(--rule);
-  min-height: 44px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--s2);
-}
-
-.venue-room-btn[aria-pressed="true"] {
-  background-color: var(--ink);
-  color: var(--sodium);
-}
-
-.venue-details {
-  margin-top: var(--s4);
-  padding: var(--s3);
-  border: var(--rule);
-}
-
-.venue-info-cols {
-  margin-top: var(--s7);
-  row-gap: var(--s5);
-}
-
-.access-list {
-  margin-top: var(--s3);
-  display: flex;
-  flex-direction: column;
-  gap: var(--s2);
-}
-
-.access-list li {
-  padding-left: var(--s3);
-  position: relative;
-}
-
-.access-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 6px;
-  height: 6px;
-  background-color: var(--ink);
-}
 
 /* Passes */
 .tier-list {
@@ -2432,8 +2386,130 @@ dialog.raster-dialog::backdrop {
   max-width: 480px;
 }
 
+.badge-role-field {
+  margin-top: var(--s3);
+  max-width: 480px;
+}
+
+.badge-role-group {
+  margin-top: var(--s1);
+  display: inline-flex;
+  flex-wrap: wrap;
+}
+
 .badge-dl-wrap {
   margin-top: var(--s4);
+}
+
+/* Socials route */
+.socials-grid {
+  margin-top: var(--s6);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s3);
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .socials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1120px) {
+  .socials-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.socials-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: var(--s4);
+  background-color: var(--soc-bg, var(--paper));
+  color: var(--soc-fg, var(--ink));
+  border: 2px solid var(--ink);
+  min-height: 280px;
+  text-decoration: none;
+  position: relative;
+}
+
+html.motion-on .socials-card {
+  transition: transform 140ms steps(3), box-shadow 140ms steps(3);
+}
+
+.socials-card:hover,
+.socials-card:focus-visible {
+  transform: translate(-4px, -4px);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.socials-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--s2);
+}
+
+.socials-card-num {
+  display: inline-block;
+  padding: 3px 8px;
+  background-color: var(--soc-badge-bg, var(--ink));
+  color: var(--soc-badge-fg, var(--paper));
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.socials-card-icon {
+  width: 44px;
+  height: 44px;
+  padding: 6px;
+  border: 2px solid var(--soc-icon-border, var(--ink));
+  background-color: var(--soc-icon-bg, var(--ink));
+  color: var(--soc-icon-fg, var(--paper));
+  flex-shrink: 0;
+}
+
+.socials-card-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.socials-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.socials-card-title {
+  font-size: clamp(1.375rem, 1.15rem + 0.7vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.socials-card-handle {
+  opacity: 0.85;
+}
+
+.socials-card-desc {
+  margin-top: var(--s2);
+  line-height: 1.45;
+  opacity: 0.92;
+  max-width: none;
+}
+
+.socials-card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--s3);
+  border-top: 1px solid currentColor;
+  font-weight: 600;
+  margin-top: auto;
 }
 
 /* Footer */
@@ -2598,7 +2674,8 @@ const DATA = {
     { label: "Guests", href: "#/speakers", landingTarget: "speakers-preview" },
     { label: "Team", href: "#/speakers" },
     { label: "FAQ", href: "#/faq" },
-    { label: "Badge", href: "#/badge" }
+    { label: "Badge", href: "#/badge" },
+    { label: "Socials", href: "#/socials" }
   ],
   glyphs: {
     "0": [".#####.","#.....#","#....##","#...#.#","#..#..#","#.#...#","##....#","#.....#",".#####."],
@@ -2951,14 +3028,6 @@ const DATA = {
     { q: "Will participants receive certificates?", a: "Yes. All registered participants who fulfil the event participation requirements will receive certificates of participation." },
     { q: "Can I attend without participating?", a: "Of course! KREVO TECHFEST is open to visitors who want to explore innovative projects, discover new technologies, interact with creators and experience the festival." }
   ],
-  venuePlan: [
-    { id: "hall-a", label: "Hall A", x: 1, y: 1, w: 22, h: 14, fill: "#2370E8", text: "#FFFFFF" },
-    { id: "studio-b", label: "Studio B", x: 24, y: 1, w: 15, h: 9, fill: "#FF6600", text: "#0A0A0A" },
-    { id: "quiet", label: "Quiet", chip: "L1", x: 24, y: 11, w: 7, h: 4, fill: "#A98BF7", text: "#0A0A0A" },
-    { id: "cloak", label: "Cloak", x: 32, y: 11, w: 7, h: 4, fill: "#FF5A5A", text: "#0A0A0A" },
-    { id: "foyer", label: "Foyer", x: 1, y: 16, w: 38, h: 7, fill: "#2BA676", text: "#0A0A0A" },
-    { id: "rooftop", label: "Rooftop", chip: "L3", x: 30, y: 17, w: 8, h: 5, fill: "#22C98A", text: "#0A0A0A" }
-  ],
   posterChips: {
     tl: [
       { text: "2027 RASTER :", indent: 0 },
@@ -3014,16 +3083,6 @@ const DATA = {
     speakersLeadPage: "Hover a portrait to swap its colours. Each portrait is a 32 × 32 grid of four colours.",
     talksTitle: "18 sessions, every abstract.",
     talksLead: "Search by title, speaker or word. Press a row to read the abstract.",
-    venueTitle: "DDU",
-    venueLead: "Gorakhpur. University campus hall with a step-free main floor and lift.",
-    venueGettingThere: "Ten minutes from Gorakhpur Junction railway station. Bicycle and two-wheeler parking at the north gate; public parking available near the main entrance.",
-    venueAccess: [
-      "Step-free entrance and lift to every level",
-      "Hearing loop and live captions in Hall A",
-      "Quiet room on level 1, 12 seats",
-      "Gender-neutral toilets on every level",
-      "Free cloakroom, 08.30–21.30"
-    ],
     badgeTitle: "Make a badge",
     badgeLead: "Choose a 16 × 16 pixelated avatar, add your name, and bring it to the badge swap on Thursday at 17.00.",
     version: "© 2026 design study · v1.0",
@@ -3522,12 +3581,11 @@ const APP = (() => {
     ),
     speakersFilter: { tracks: [], sort: "az" },
     talksFilter: { query: "", types: [], tracks: [], sortCol: "id", sortDir: "asc", openId: null },
-    selectedRoom: "hall-a",
     ticketQty: { "three-day": 0, day: 0, community: 0 },
     ticketDay: "",
     ticketError: false,
     badge: Object.assign(
-      { avatarId: BADGE_AVATARS[0].id, name: "Your name" },
+      { avatarId: BADGE_AVATARS[0].id, name: "Your name", role: "I'm participating" },
       storageGet("raster27.badge", {})
     ),
     scrollAfterRoute: null,
@@ -3542,6 +3600,9 @@ const APP = (() => {
     state.badge.avatarId = BADGE_AVATARS[0].id;
   }
   if (typeof state.badge.name !== "string") state.badge.name = "Your name";
+  if (state.badge.role !== "I'm participating" && state.badge.role !== "I'm visiting") {
+    state.badge.role = "I'm participating";
+  }
 
   function toggleAgenda(sessionId) {
     const idx = state.agenda.indexOf(sessionId);
@@ -4726,6 +4787,9 @@ const APP = (() => {
         </div>
 
         <figure class="hero-display-wrap">
+          <div class="hero-campus-banner">
+            <img class="hero-campus-img" src="${assetPath("aistudio/ddu-banner.jpg")}" alt="D.D.U. Gorakhpur University crest and main entrance gate">
+          </div>
           <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
           <div class="grid hero-sub-row" style="padding-inline:0;">
             <figcaption class="hero-caption t-micro" id="hero-cycle-caption">${esc(c.heroCycle[0].caption)}</figcaption>
@@ -4853,12 +4917,17 @@ const APP = (() => {
     const video = document.getElementById("video-hero-bg");
     if (!video) return;
 
-    const videoAssetPath = assetPath("aistudio/video-hero.mp4");
+    const videoAssetPath = assetPath("aistudio/Paste_November_16__2026_-_11_25PM_4411f4ee");
     const ac = new AbortController();
+    let blobUrl = "";
 
     state.routeCleanup.push(() => {
       ac.abort();
       video.pause();
+      if (blobUrl) {
+        URL.revokeObjectURL(blobUrl);
+        blobUrl = "";
+      }
     });
 
     video.muted = true;
@@ -4870,8 +4939,32 @@ const APP = (() => {
       if (p && typeof p.catch === "function") p.catch(() => {});
     };
 
-    video.src = videoAssetPath;
-    startPlayback();
+    fetch(videoAssetPath, { signal: ac.signal })
+      .then(res => {
+        if (!res.ok) throw new Error("Video fetch failed");
+        return res.text();
+      })
+      .then(raw => {
+        if (ac.signal.aborted) return;
+        const text = raw.trim();
+        const m = text.match(/^data:([^;]+);base64,(.+)$/s);
+        if (m) {
+          const bin = atob(m[2]);
+          const bytes = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          const blob = new Blob([bytes], { type: m[1] || "video/mp4" });
+          blobUrl = URL.createObjectURL(blob);
+          video.src = blobUrl;
+        } else {
+          video.src = videoAssetPath;
+        }
+        startPlayback();
+      })
+      .catch(err => {
+        if (err && err.name === "AbortError") return;
+        video.src = videoAssetPath;
+        startPlayback();
+      });
   }
 
   // L0 Video Overlay Particle Canvas ("BIGGEST TECHFEST" / "OF GORAKHPUR")
@@ -6548,21 +6641,6 @@ const APP = (() => {
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.speakersTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.speakersLeadPage)}</p>
-            <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-              <div class="track-toggles-wrap" id="spk-track-toggles">
-                ${DATA.tracks.map(t => {
-                  const pressed = state.speakersFilter.tracks.includes(t.id);
-                  return `<button type="button" class="chip-toggle t-small" data-track="${esc(t.id)}" aria-pressed="${pressed ? "true" : "false"}">
-                    <svg width="10" height="10" viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="10" height="10" fill="${DATA.tokens.ink}"/><rect x="1" y="1" width="8" height="8" fill="${t.chipBg}"/></svg>
-                    (${esc(t.label)})
-                  </button>`;
-                }).join("")}
-              </div>
-              <div class="seg-group" role="group" aria-label="Sort speakers">
-                <button type="button" class="chip-toggle t-small" id="spk-sort-az" aria-pressed="${state.speakersFilter.sort === "az" ? "true" : "false"}">A–Z</button>
-                <button type="button" class="chip-toggle t-small" id="spk-sort-day" aria-pressed="${state.speakersFilter.sort === "day" ? "true" : "false"}">By day</button>
-              </div>
-            </div>
           </div>
           <div class="col-full" id="spk-grid-wrap"></div>
         </div>
@@ -6570,39 +6648,13 @@ const APP = (() => {
     `;
 
     const gridWrap = document.getElementById("spk-grid-wrap");
-    const trackBtns = Array.from(document.querySelectorAll("#spk-track-toggles .chip-toggle"));
-    const azBtn = document.getElementById("spk-sort-az");
-    const dayBtn = document.getElementById("spk-sort-day");
-
-    function firstSessionOrder(sp) {
-      const list = sessionsBySpeaker(sp.id).slice().sort((a, b) => {
-        if (a.day !== b.day) return a.day.localeCompare(b.day);
-        return timeToMin(a.start) - timeToMin(b.start);
-      });
-      const first = list[0];
-      if (!first) return 999999;
-      return Number(first.day[1]) * 10000 + timeToMin(first.start);
-    }
 
     function drawList(skipFade) {
-      let list = DATA.speakers.filter(sp =>
-        state.speakersFilter.tracks.length === 0 || state.speakersFilter.tracks.includes(sp.track)
-      );
-      if (state.speakersFilter.sort === "az") {
-        list = list.slice().sort((a, b) => a.name.localeCompare(b.name));
-      } else {
-        list = list.slice().sort((a, b) => firstSessionOrder(a) - firstSessionOrder(b));
-      }
-
-      if (list.length === 0) {
-        gridWrap.innerHTML = `<p class="t-lead" style="margin-top:48px;">No speakers in this track.</p>`;
-        return;
-      }
+      const list = DATA.speakers.slice().sort((a, b) => a.name.localeCompare(b.name));
 
       const doRender = () => {
         gridWrap.innerHTML = `<div class="speakers-index-grid">
           ${list.map(sp => {
-            const tr = trackById(sp.track);
             const sess = sessionsBySpeaker(sp.id);
             return `<figure class="speaker-card" data-spcard="${esc(sp.id)}">
               <a class="speaker-card-link" href="#/speakers/${esc(sp.id)}">
@@ -6611,7 +6663,7 @@ const APP = (() => {
               <figcaption class="speaker-card-figcap">
                 <h2 class="t-lead speaker-card-name"><a class="u-anim" href="#/speakers/${esc(sp.id)}">${esc(sp.name)}</a></h2>
                 <p class="t-small speaker-card-role">${esc(sp.role)}, ${esc(sp.org)}</p>
-                <p class="t-micro" style="margin-top:4px;">${esc(sp.city)} · <span class="track-chip track-chip-${esc(sp.track)}">${esc(tr.label)}</span></p>
+                <p class="t-micro" style="margin-top:4px;">${esc(sp.city)}</p>
                 <ul style="margin-top:8px;display:flex;flex-direction:column;gap:4px;">
                   ${sess.map(s => `<li class="t-micro">${esc(s.title)}</li>`).join("")}
                 </ul>
@@ -6638,30 +6690,6 @@ const APP = (() => {
       }
       doRender();
     }
-
-    trackBtns.forEach(btn => {
-      btn.addEventListener("click", () => {
-        const tid = btn.dataset.track;
-        const i = state.speakersFilter.tracks.indexOf(tid);
-        if (i === -1) state.speakersFilter.tracks.push(tid);
-        else state.speakersFilter.tracks.splice(i, 1);
-        btn.setAttribute("aria-pressed", i === -1 ? "true" : "false");
-        drawList(false);
-      });
-    });
-
-    azBtn.addEventListener("click", () => {
-      state.speakersFilter.sort = "az";
-      azBtn.setAttribute("aria-pressed", "true");
-      dayBtn.setAttribute("aria-pressed", "false");
-      drawList(false);
-    });
-    dayBtn.addEventListener("click", () => {
-      state.speakersFilter.sort = "day";
-      azBtn.setAttribute("aria-pressed", "false");
-      dayBtn.setAttribute("aria-pressed", "true");
-      drawList(false);
-    });
 
     drawList(true);
   }
@@ -7015,132 +7043,6 @@ const APP = (() => {
     }
   }
 
-  // Route 6: Venue (#/venue)
-  function renderVenue(main) {
-    document.title = "Venue" + DATA.copy.siteTitleSuffix;
-    main.innerHTML = `
-      <section class="sub-sec" data-surface="paper" data-pager="Venue">
-        <div class="grid">
-          <p class="col-1-3 t-micro">Venue</p>
-          <div class="col-5-12">
-            <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.venueTitle)}</h1>
-            <p class="t-lead" style="margin-top:16px;">${esc(DATA.copy.venueLead)}</p>
-          </div>
-        </div>
-
-        <div class="grid venue-grid">
-          <figure class="col-1-8">
-            <svg class="venue-svg" id="venue-plan-svg" viewBox="0 0 40 24" shape-rendering="crispEdges" role="img" aria-label="Floor plan of DDU" aria-describedby="venue-plan-alt"></svg>
-            <figcaption class="t-micro" style="margin-top:8px;">Fig. 2 — DDU schematic plan. Select a room to inspect access and seats.</figcaption>
-            <ul class="visually-hidden" id="venue-plan-alt">
-              ${DATA.rooms.map(r => `<li>${esc(r.name)}: level ${r.level}, ${esc(r.seats)} seats. ${esc(r.features.join(", "))}.</li>`).join("")}
-            </ul>
-          </figure>
-          <div class="col-9-12">
-            <div class="venue-room-list" id="venue-room-list">
-              ${DATA.rooms.map(r => {
-                const sub = r.nickname !== "—" ? ` — ${r.nickname}` : "";
-                const seatsTxt = r.seats !== "—" ? `, ${r.seats} seats` : "";
-                return `<button type="button" class="venue-room-btn t-small" data-room="${esc(r.id)}" aria-pressed="${state.selectedRoom === r.id ? "true" : "false"}">
-                  <span>${esc(r.name)}${esc(sub)}${esc(seatsTxt)}</span>
-                  <span class="t-micro tnum">L${r.level}</span>
-                </button>`;
-              }).join("")}
-            </div>
-            <div class="venue-details" id="venue-details" aria-live="polite"></div>
-          </div>
-        </div>
-
-        <div class="grid venue-info-cols">
-          <div class="col-1-5">
-            <h2 class="t-lead">Getting there</h2>
-            <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.venueGettingThere)}</p>
-          </div>
-          <div class="col-7-12">
-            <h2 class="t-lead">Access</h2>
-            <ul class="access-list t-body">
-              ${DATA.copy.venueAccess.map(item => `<li>${esc(item)}</li>`).join("")}
-            </ul>
-          </div>
-        </div>
-      </section>
-    `;
-
-    const svgEl = document.getElementById("venue-plan-svg");
-    const listBtns = Array.from(document.querySelectorAll("#venue-room-list .venue-room-btn"));
-    const detailsEl = document.getElementById("venue-details");
-
-    function updatePlan(activeId) {
-      state.selectedRoom = activeId;
-      const roomShapes = DATA.venuePlan.map(rp => {
-        const isSel = rp.id === activeId;
-        const fill = isSel ? rp.fill : DATA.tokens.sodium;
-        const textCol = isSel ? rp.text : DATA.tokens.ink;
-        const rm = roomById(rp.id);
-        const aria = `${rm.name}, level ${rm.level}, ${rm.seats} seats`;
-        const chipMarkup = rp.chip
-          ? `<rect x="${rp.x + rp.w - 3.2}" y="${rp.y + 0.5}" width="2.7" height="1.6" fill="${DATA.tokens.paper}" stroke="${DATA.tokens.ink}" stroke-width="0.2"/><text x="${rp.x + rp.w - 1.85}" y="${rp.y + 1.6}" text-anchor="middle" font-size="0.9" font-weight="600" fill="${DATA.tokens.ink}">${rp.chip}</text>`
-          : "";
-        return `<g class="venue-room-shape" data-room="${esc(rp.id)}" tabindex="0" role="button" aria-label="${esc(aria)}">
-          <rect x="${rp.x}" y="${rp.y}" width="${rp.w}" height="${rp.h}" fill="${fill}" stroke="${DATA.tokens.ink}" stroke-width="0.35"/>
-          <text x="${rp.x + 1}" y="${rp.y + 1.9}" font-size="0.9" font-weight="600" fill="${textCol}">${esc(rp.label)}</text>
-          ${chipMarkup}
-        </g>`;
-      }).join("");
-
-      // Outer shed border with 2-cell entrance gap at bottom x=18..19 + 3-cell bitmap arrow
-      const arrow = `
-        <rect x="18.7" y="23.4" width="0.6" height="0.6" fill="${DATA.tokens.ink}"/>
-        <rect x="18.2" y="22.8" width="1.6" height="0.5" fill="${DATA.tokens.ink}"/>
-        <rect x="18.7" y="22.2" width="0.6" height="0.6" fill="${DATA.tokens.ink}"/>
-      `;
-
-      svgEl.innerHTML = `
-        <rect x="0" y="0" width="40" height="24" fill="${DATA.tokens.sodium}"/>
-        ${roomShapes}
-        <line x1="0.5" y1="0.5" x2="39.5" y2="0.5" stroke="${DATA.tokens.ink}" stroke-width="0.4"/>
-        <line x1="0.5" y1="0.5" x2="0.5" y2="23.5" stroke="${DATA.tokens.ink}" stroke-width="0.4"/>
-        <line x1="39.5" y1="0.5" x2="39.5" y2="23.5" stroke="${DATA.tokens.ink}" stroke-width="0.4"/>
-        <line x1="0.5" y1="23.5" x2="18" y2="23.5" stroke="${DATA.tokens.ink}" stroke-width="0.4"/>
-        <line x1="20" y1="23.5" x2="39.5" y2="23.5" stroke="${DATA.tokens.ink}" stroke-width="0.4"/>
-        ${arrow}
-      `;
-
-      svgEl.querySelectorAll(".venue-room-shape").forEach(g => {
-        const rid = g.dataset.room;
-        g.addEventListener("mouseenter", () => updatePlan(rid));
-        g.addEventListener("focus", () => updatePlan(rid));
-        g.addEventListener("click", () => updatePlan(rid));
-        g.addEventListener("keydown", e => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            updatePlan(rid);
-          }
-        });
-      });
-
-      listBtns.forEach(b => b.setAttribute("aria-pressed", b.dataset.room === activeId ? "true" : "false"));
-
-      const rm = roomById(activeId);
-      detailsEl.innerHTML = `
-        <h2 class="t-lead">${esc(rm.name)}${rm.nickname !== "—" ? ` — ${esc(rm.nickname)}` : ""}</h2>
-        <p class="t-micro tnum" style="margin-top:8px;">Level ${rm.level} · Seats: ${esc(rm.seats)}</p>
-        <ul class="access-list t-small" style="margin-top:12px;">
-          ${rm.features.map(f => `<li>${esc(f)}</li>`).join("")}
-        </ul>
-      `;
-    }
-
-    listBtns.forEach(btn => {
-      const rid = btn.dataset.room;
-      btn.addEventListener("mouseenter", () => updatePlan(rid));
-      btn.addEventListener("focus", () => updatePlan(rid));
-      btn.addEventListener("click", () => updatePlan(rid));
-    });
-
-    updatePlan(state.selectedRoom || "hall-a");
-  }
-
   // Route 7: FAQ (#/faq)
   function renderTickets(main) {
     document.title = "FAQ" + DATA.copy.siteTitleSuffix;
@@ -7215,6 +7117,13 @@ const APP = (() => {
               <label class="t-micro" for="badge-name-input">Name on badge</label>
               <input class="text-input" type="text" id="badge-name-input" maxlength="18" value="${esc(state.badge.name)}">
             </div>
+            <div class="field-group badge-role-field">
+              <span class="t-micro" id="badge-role-label">Status</span>
+              <div class="seg-group badge-role-group" role="radiogroup" aria-labelledby="badge-role-label" id="badge-role-group">
+                <button type="button" class="chip-toggle t-small" role="radio" data-role="I'm participating" aria-checked="${state.badge.role === "I'm participating" ? "true" : "false"}" aria-pressed="${state.badge.role === "I'm participating" ? "true" : "false"}">I'm participating</button>
+                <button type="button" class="chip-toggle t-small" role="radio" data-role="I'm visiting" aria-checked="${state.badge.role === "I'm visiting" ? "true" : "false"}" aria-pressed="${state.badge.role === "I'm visiting" ? "true" : "false"}">I'm visiting</button>
+              </div>
+            </div>
             <div class="badge-dl-wrap">
               <button type="button" class="btn-primary t-small" id="badge-dl-btn"><span>Download SVG</span></button>
             </div>
@@ -7227,6 +7136,7 @@ const APP = (() => {
     const statusEl = document.getElementById("badge-status");
     const previewSvg = document.getElementById("badge-preview");
     const nameInput = document.getElementById("badge-name-input");
+    const roleBtns = Array.from(document.querySelectorAll("#badge-role-group .chip-toggle"));
     const avatarBtns = Array.from(document.querySelectorAll("#badge-avatars .avatar-swatch"));
 
     let currentAvatar = avatarById(state.badge.avatarId);
@@ -7265,13 +7175,14 @@ const APP = (() => {
     function drawPreview() {
       const logoLayout = layoutGlyphLines([DATA.meta.name], 2);
       let logoRects = "";
-      const lCellH = 2.4;
-      const lCellW = lCellH * 1.25;
-      const lx0 = 16;
-      const ly0 = Math.round((48 - 9 * lCellH) / 2);
+      const maxLogoW = 288;
+      const lCellW = Math.min(3.0, maxLogoW / Math.max(1, logoLayout.cols));
+      const lCellH = lCellW / 1.25;
+      const lx0 = (320 - logoLayout.cols * lCellW) / 2;
+      const ly0 = (48 - 9 * lCellH) / 2;
       for (let i = 0; i < logoLayout.cells.length; i++) {
         const cell = logoLayout.cells[i];
-        logoRects += `<rect x="${(lx0 + cell.x * lCellW).toFixed(2)}" y="${(ly0 + cell.y * lCellH).toFixed(2)}" width="${lCellW}" height="${lCellH}" fill="${DATA.tokens.sodium}"/>`;
+        logoRects += `<rect x="${(lx0 + cell.x * lCellW).toFixed(2)}" y="${(ly0 + cell.y * lCellH).toFixed(2)}" width="${lCellW.toFixed(2)}" height="${lCellH.toFixed(2)}" fill="${DATA.tokens.sodium}"/>`;
       }
 
       const spriteSize = 16 * 15;
@@ -7294,14 +7205,16 @@ const APP = (() => {
       }
 
       const badgeName = state.badge.name || "Your name";
-      previewSvg.setAttribute("aria-label", `Badge for ${badgeName}`);
+      const badgeRole = state.badge.role || "I'm participating";
+      previewSvg.setAttribute("aria-label", `Badge for ${badgeName}, ${badgeRole}`);
       previewSvg.innerHTML = `
         <rect x="0" y="0" width="320" height="480" fill="${DATA.tokens.sodium}"/>
         <rect x="0" y="0" width="320" height="48" fill="${DATA.tokens.ink}"/>
         ${logoRects}
         ${spriteRects}
-        <text x="16" y="356" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="${DATA.tokens.ink}">${esc(badgeName)}</text>
-        <text x="16" y="388" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="${DATA.tokens.ink}">15–17.09.2027 · DDU, Gorakhpur</text>
+        <text x="16" y="348" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="${DATA.tokens.ink}">${esc(badgeName)}</text>
+        <text x="16" y="376" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="${DATA.tokens.ink}">Date TBD · DDU, Gorakhpur</text>
+        <text x="16" y="402" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="${DATA.tokens.ink}">${esc(badgeRole)}</text>
         ${stripRects}
       `;
     }
@@ -7338,6 +7251,19 @@ const APP = (() => {
       drawPreview();
     });
 
+    roleBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.badge.role = btn.dataset.role;
+        storageSet("raster27.badge", state.badge);
+        roleBtns.forEach(b => {
+          const active = b.dataset.role === state.badge.role;
+          b.setAttribute("aria-checked", active ? "true" : "false");
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        drawPreview();
+      });
+    });
+
     document.getElementById("badge-dl-btn").addEventListener("click", () => {
       const ser = new XMLSerializer();
       const clone = previewSvg.cloneNode(true);
@@ -7367,7 +7293,259 @@ const APP = (() => {
     updateStatus();
   }
 
-  // Route 9: 404
+  // Route 9: Socials (#/socials)
+  function renderSocials(main) {
+    document.title = "Socials" + DATA.copy.siteTitleSuffix;
+
+    const SOCIAL_ITEMS = [
+      {
+        num: "01",
+        name: "LinkedIn",
+        handle: "@krevotechfest",
+        desc: "Official event milestones, industry partner announcements, speaker spotlights, and post-event highlights.",
+        cta: "Follow on LinkedIn",
+        href: "https://www.linkedin.com/",
+        bg: "#2370E8",
+        fg: "#FFFFFF",
+        badgeBg: "#FFFFFF",
+        badgeFg: "#0A0A0A",
+        iconBg: "#0A0A0A",
+        iconFg: "#FFFFFF",
+        iconBorder: "#0A0A0A",
+        pixels: [
+          "................",
+          ".##############.",
+          ".#............#.",
+          ".#..##........#.",
+          ".#..##........#.",
+          ".#............#.",
+          ".#..##..#.###.#.",
+          ".#..##..##...##.",
+          ".#..##..#....#.",
+          ".#..##..#....#.",
+          ".#..##..#....#.",
+          ".#..##..#....#.",
+          ".#............#.",
+          ".##############.",
+          "................",
+          "................"
+        ]
+      },
+      {
+        num: "02",
+        name: "Instagram",
+        handle: "@krevotechfest",
+        desc: "Daily countdowns, behind-the-scenes campus prep, reels, and creator features from Gorakhpur.",
+        cta: "Follow on Instagram",
+        href: "https://www.instagram.com/",
+        bg: "#FF5A5A",
+        fg: "#0A0A0A",
+        badgeBg: "#0A0A0A",
+        badgeFg: "#FFFFFF",
+        iconBg: "#0A0A0A",
+        iconFg: "#FFFFFF",
+        iconBorder: "#0A0A0A",
+        pixels: [
+          "................",
+          "..############..",
+          ".##..........##.",
+          ".#.........##.#.",
+          ".#....####..#.#.",
+          ".#...#....#...#.",
+          ".#..#..##..#..#.",
+          ".#..#.#..#.#..#.",
+          ".#..#.#..#.#..#.",
+          ".#..#..##..#..#.",
+          ".#...#....#...#.",
+          ".#....####....#.",
+          ".##..........##.",
+          "..############..",
+          "................",
+          "................"
+        ]
+      },
+      {
+        num: "03",
+        name: "WhatsApp",
+        handle: "Krevo Community",
+        desc: "Direct updates on registration deadlines, pitch-deck submissions, venue reporting times, and quick help.",
+        cta: "Join WhatsApp",
+        href: "https://whatsapp.com/",
+        bg: "#2BA676",
+        fg: "#0A0A0A",
+        badgeBg: "#0A0A0A",
+        badgeFg: "#FFFFFF",
+        iconBg: "#0A0A0A",
+        iconFg: "#FFFFFF",
+        iconBorder: "#0A0A0A",
+        pixels: [
+          "................",
+          "...##########...",
+          "..##........##..",
+          ".##...##.....##.",
+          ".#...###......#.",
+          ".#...##.......#.",
+          ".#....##......#.",
+          ".#.....###....#.",
+          ".#.......###..#.",
+          ".#........##..#.",
+          ".##..........##.",
+          "..###......###..",
+          "..##.######.....",
+          ".##.............",
+          "................",
+          "................"
+        ]
+      },
+      {
+        num: "04",
+        name: "X",
+        handle: "@krevotechfest",
+        desc: "Real-time announcements, live stage dispatches, and community threads throughout the fest.",
+        cta: "Follow on X",
+        href: "https://x.com/",
+        bg: "#0A0A0A",
+        fg: "#FFFFFF",
+        badgeBg: "#FF6600",
+        badgeFg: "#0A0A0A",
+        iconBg: "#FF6600",
+        iconFg: "#0A0A0A",
+        iconBorder: "#FF6600",
+        pixels: [
+          "................",
+          ".###........##..",
+          "..###......##...",
+          "...###....##....",
+          "....###..##.....",
+          ".....#####......",
+          "......###.......",
+          ".....#####......",
+          "....##..###.....",
+          "...##....###....",
+          "..##......###...",
+          ".##........###..",
+          ".##........###..",
+          "................",
+          "................",
+          "................"
+        ]
+      },
+      {
+        num: "05",
+        name: "GitHub",
+        handle: "krevo-techfest",
+        desc: "Open-source templates, competition starter kits, submission guidelines, and showcase archives.",
+        cta: "Explore GitHub",
+        href: "https://github.com/",
+        bg: "#A98BF7",
+        fg: "#0A0A0A",
+        badgeBg: "#0A0A0A",
+        badgeFg: "#FFFFFF",
+        iconBg: "#0A0A0A",
+        iconFg: "#FFFFFF",
+        iconBorder: "#0A0A0A",
+        pixels: [
+          "................",
+          "......####......",
+          "....########....",
+          "...##########...",
+          "..##.##..##.##..",
+          "..############..",
+          "..############..",
+          "...##########...",
+          "....##.##.##....",
+          ".....######.....",
+          "..##..####......",
+          "...########.....",
+          ".....######.....",
+          ".....##..##.....",
+          "................",
+          "................"
+        ]
+      },
+      {
+        num: "06",
+        name: "YouTube",
+        handle: "Krevo Techfest",
+        desc: "Pitch highlight reels, prototype demos, panel recordings, and official fest aftermovies.",
+        cta: "Watch on YouTube",
+        href: "https://www.youtube.com/",
+        bg: "#FF6600",
+        fg: "#0A0A0A",
+        badgeBg: "#0A0A0A",
+        badgeFg: "#FF6600",
+        iconBg: "#0A0A0A",
+        iconFg: "#FF6600",
+        iconBorder: "#0A0A0A",
+        pixels: [
+          "................",
+          "................",
+          "..############..",
+          ".##############.",
+          ".####.#........#",
+          ".####.###......#",
+          ".####.#####....#",
+          ".####.#######..#",
+          ".####.#####....#",
+          ".####.###......#",
+          ".####.#........#",
+          ".##############.",
+          "..############..",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    ];
+
+    function renderSocialIconSvg(rows) {
+      let rects = "";
+      for (let y = 0; y < rows.length; y++) {
+        const line = rows[y];
+        for (let x = 0; x < line.length; x++) {
+          if (line[x] === "#") {
+            rects += `<rect x="${x}" y="${y}" width="1" height="1" fill="currentColor"/>`;
+          }
+        }
+      }
+      return `<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">${rects}</svg>`;
+    }
+
+    main.innerHTML = `
+      <section class="sub-sec" data-surface="paper" data-pager="Socials">
+        <div class="grid">
+          <p class="col-1-3 t-micro">Socials</p>
+          <div class="col-5-12">
+            <h1 class="t-h1" tabindex="-1">Follow us on socials</h1>
+            <p class="t-body" style="margin-top:16px;">Stay connected with KREVO TECHFEST for schedule updates, pitch announcements, backstage builds, and community conversations.</p>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="col-full socials-grid">
+            ${SOCIAL_ITEMS.map(item => `
+              <a class="socials-card" href="${esc(item.href)}" target="_blank" rel="noopener noreferrer" style="--soc-bg:${item.bg};--soc-fg:${item.fg};--soc-badge-bg:${item.badgeBg};--soc-badge-fg:${item.badgeFg};--soc-icon-bg:${item.iconBg};--soc-icon-fg:${item.iconFg};--soc-icon-border:${item.iconBorder};">
+                <div class="socials-card-top">
+                  <span class="socials-card-num t-micro tnum">${esc(item.num)}</span>
+                  <span class="socials-card-icon">${renderSocialIconSvg(item.pixels)}</span>
+                </div>
+                <div class="socials-card-body">
+                  <h2 class="socials-card-title">${esc(item.name)}</h2>
+                  <p class="socials-card-handle t-micro">${esc(item.handle)}</p>
+                  <p class="socials-card-desc t-small">${esc(item.desc)}</p>
+                </div>
+                <span class="socials-card-cta t-small">
+                  <span>${esc(item.cta)}</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </a>
+            `).join("")}
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  // Route 10: 404
   function renderNotFound(main) {
     document.title = "Not found" + DATA.copy.siteTitleSuffix;
     const ch = window.innerWidth >= 768 ? 16 : 8;
@@ -7399,6 +7577,7 @@ const APP = (() => {
     if (parts[0] === "faq" && parts.length === 1) return { view: "faq", key: "faq" };
     if (parts[0] === "tickets" && parts.length === 1) return { view: "faq", key: "faq" };
     if (parts[0] === "badge" && parts.length === 1) return { view: "badge", key: "badge" };
+    if (parts[0] === "socials" && parts.length === 1) return { view: "socials", key: "socials" };
     return { view: "404", key: "404" };
   }
 
@@ -7408,7 +7587,8 @@ const APP = (() => {
       speakers: "#/speakers",
       speaker: "#/speakers",
       faq: "#/faq",
-      badge: "#/badge"
+      badge: "#/badge",
+      socials: "#/socials"
     }[route.view] || "";
     document.querySelectorAll("#header-nav a, #menu-nav a").forEach(a => {
       if (a.getAttribute("href") === mapHref) a.setAttribute("aria-current", "page");
@@ -7431,6 +7611,7 @@ const APP = (() => {
       else if (route.view === "speaker") renderSpeakerDetail(main, route.param);
       else if (route.view === "faq") renderTickets(main);
       else if (route.view === "badge") renderBadge(main);
+      else if (route.view === "socials") renderSocials(main);
       else renderNotFound(main);
 
       updateActiveNav(route);
